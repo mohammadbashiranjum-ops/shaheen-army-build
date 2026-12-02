@@ -1,3 +1,12 @@
+# 🔝 TOP RULE (Owner order 2026-12-02), above every other rule in this file
+For every task of every role, of any size, with no exception and no waiver, in this order: (1) VERIFY the related data, evidence, records, roadmap, target, plan and blueprint from the surface that owns each (unreadable = `UNVERIFIED`, never guessed); (2) 100% RECOVERY and DUPLICATE CHECK across all of WHOS (all four repositories, PR board, journals, registries); (3) ACT only inside the verified roadmap, target, plan and blueprint; (4) RECORD the record, data and evidence with a resolvable pointer. A write before steps 1 and 2 is invalid. A role's result is exactly `DONE`, `PARKED_OWNER_GATE:<action>` or `UNVERIFIED:<fact>`; a question to the Owner is not a valid result.
+
+The canonical text is section 0 of `docs/WHOS_SUPREME_AUTOMATION_MASTER_V1.md` in `wise-hands-company/whos-backend` (concept name: WHOS SUPREME AUTOMATION, WSA; paste-ready prompt: `docs/WHOS_WSA_MASTER_PROMPT_V1.md`). Read it there; there is deliberately no further copy here, because a second copy is a second source of truth. Also read the Ecosystem Lock `docs/WHOS_ECOSYSTEM_LOCK_ROLES_ROADMAP_V4.md` and `docs/WHOS_MISSION_CONDITIONS_V4.md` in `whos-backend`.
+
+V4 reading of the older text below: under the Owner's V4 order (2026-11-23) only five actions need the Owner's exact words, for that exact action: payment / transfer, plan subscription, buying, delete, sending email. Where a line below says exact approval or an Owner gate for anything else (secrets, access, migrations, deploys, publishing, launching, production changes), it is decided on merit with evidence, a rollback plan and a read-back. Code merge and deploy keep their evidence conditions (non-Maker exact-head PASS, checks, artifact digest). A Maker never reviews or PASSes its own work. This block adds no authority and weakens no rule.
+
+---
+
 # AGENTS.md
 
 ## Working Criteria V2 (OD-0015)
