@@ -9,6 +9,10 @@ V4 reading of the older text below: under the Owner's V4 order (2026-11-23) only
 
 The Owner locked two missions, in this order: Mission 1 is the WHOS ecosystem alive forever; Mission 2 is the real business, and it starts only after the Mission 1 exit gate passes. The canonical text, including the exit gate and the working habits, is the section "Two missions" in `AGENTS.md` of `wise-hands-company/whos-backend`. Read it there; there is deliberately no copy here, because a second copy is a second source of truth. This block adds no authority and weakens no rule.
 
+## Operating Law (Owner order 2026-12-08)
+
+No PRs for operations: every operating action of the running ecosystem runs by API, webhook or event; a PR is for code that cannot be done by API only. Before every task, step, mission, feature and part: investigate and recover first (TOP RULE steps 1 and 2), and reuse what WHOS already has (WHOS, then a connected component, then a free open-source part, only then new work). Keep every part under hawk-eye real-use monitoring. The canonical text is the section "Operating Law (Owner order 2026-12-08)" in `AGENTS.md` of `wise-hands-company/whos-backend`. Read it there; there is deliberately no copy here, because a second copy is a second source of truth. This block adds no authority and weakens no rule.
+
 ---
 
 # AGENTS.md
